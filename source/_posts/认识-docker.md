@@ -215,7 +215,7 @@ docker 是在 Ubuntu 下诞生和发展的，docker 的最新特性都是在 Ubu
 如果不想每次运行 docker 都使用 sudo 权限，可以把用户加到 docker 组中。如我的用户名为 `wqf` ，则添加命令如下：
 
 ```bash
-sudo usemod -aG docker wqf
+sudo usermod -aG docker wqf
 ```
 
 重启生效后，执行 docker 命令就不用再加 `sudo` 了。
